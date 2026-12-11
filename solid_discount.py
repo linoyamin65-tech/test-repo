@@ -7,7 +7,6 @@ class StudentDiscount(Discount):
     # Extends Discount: 10% off
     def apply(self, total):
         return total * 0.90
-
 class PromoDiscount(Discount):
     # Extends Discount: 200 KES off
     def apply(self, total):
